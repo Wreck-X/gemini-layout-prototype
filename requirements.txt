@@ -1,0 +1,6 @@
+pymupdf
+google-genai>=1.67
+fastapi
+uvicorn
+python-multipart
+pillow
